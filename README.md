@@ -265,7 +265,7 @@ A curated list of Swift packages, libraries, tools, and learning resources for A
 - [swift-opml](https://github.com/jaywcjlove/swift-opml) - Parse and generate OPML files in Swift.
 - [OUIData](https://github.com/jaywcjlove/OUIData) - IEEE OUI vendor data package for Swift.
 - [FileKit](https://github.com/nvzqz/FileKit) - Simple and expressive file management library for Swift.
-- [ZIPFoundation](https://github.com/weichsel/ZIPFoundation) - Library for reading and writing ZIP archives in Swift.
+- [ZIPFoundation](https://github.com/weichsel/ZIPFoundation) - Library for reading and writing ZIP archives archives in Swift.
 - [Realm Swift](https://github.com/realm/realm-swift) - Mobile database with live objects and sync ecosystem.
 - [SQLite.swift](https://github.com/stephencelis/SQLite.swift) - Type-safe SQLite wrapper for Swift.
 - [GRDB.swift](https://github.com/groue/GRDB.swift) - SQLite toolkit with query interface and migrations.
@@ -418,7 +418,7 @@ A curated list of Swift packages, libraries, tools, and learning resources for A
 - [Compass](https://github.com/hyperoslo/Compass) - Centralized navigation system for applications.
 - [SwiftKVC](https://github.com/bradhilton/SwiftKVC) - Key-Value Coding for native Swift types.
 - [Tactile](https://github.com/delba/Tactile) - Safer and more idiomatic response to gestures and control events.
-- [BetterCodable](https://github.com/marksands/BetterCodable) - Property wrappers that improve Codable model ergonomics.
+- [BetterCodable](https://github.com/marksands/BetterCodable) - Property wrappers for cleaner Codable models.
 - [FlagAndCountryCode](https://github.com/exyte/FlagAndCountryCode) - Country phone code and flag utilities for UIKit and SwiftUI.
 - [GoodExtensions-iOS](https://github.com/GoodRequest/GoodExtensions-iOS) - Frequently used extensions for iOS development.
 - [GoodUIKit](https://github.com/GoodRequest/GoodUIKit) - Reusable UIKit snippets and UI extensions.
@@ -511,7 +511,7 @@ A curated list of Swift packages, libraries, tools, and learning resources for A
 - [PryntTrimmerView](https://github.com/HHK1/PryntTrimmerView) - Trim and crop video in iOS apps.
 - [SwiftFFmpeg](https://github.com/sunlubo/SwiftFFmpeg) - Wrapper for the FFmpeg C API in Swift.
 - [FFmpegKit](https://github.com/jaywcjlove/ffmpeg-kit) - FFmpegKit for iOS and macOS with a Swift API and minimal C bridge to FFmpeg.
-- [MMPlayerView](https://github.com/MillmanY/MMPlayerView) - Custom AVPlayer-based view with transition effects.
+- [MMPlayerView](https://github.com/jaywcjlove/ffmpeg-kit) - FFmpegKit for iOS and macOS with a Swift API and minimal C bridge to FFmpeg.
 - [MobilePlayer](https://github.com/sahin/mobileplayer-ios) - Customizable media player for iOS.
 - [PlayerView](https://github.com/davidlondono/PlayerView) - UIView-based video player with state callbacks.
 - [SwiftVideoBackground](https://github.com/dingwilson/SwiftVideoBackground) - UIView subclass for video backgrounds.
@@ -594,7 +594,7 @@ A curated list of Swift packages, libraries, tools, and learning resources for A
 - [Mocker](https://github.com/us/mocker) - Docker-compatible container CLI for macOS.
 - [nef](https://github.com/bow-swift/nef) - Command line tools for compile-time verified playground documentation.
 - [Progress.swift](https://github.com/jkandzi/Progress.swift) - Beautiful progress bars for command line apps.
-- [SwiftCLI](https://github.com/jakeheis/SwiftCLI) - Framework for developing command line applications.
+- [SwiftCLI](https://github.com/jaywcjlove/SwiftCLI) - Build command line tools with Swift.
 - [Swiftline](https://github.com/nsomar/Swiftline) - Helper tools for creating command line apps.
 - [SwiftShell](https://github.com/kareman/SwiftShell) - Run shell commands and build command line apps from Swift.
 - [SwiftTerm](https://github.com/migueldeicaza/SwiftTerm) - Embeddable terminal emulator library for Swift apps.
